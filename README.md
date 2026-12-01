@@ -10,7 +10,7 @@ You can click the Preview link to take a look at your changes.
   <span>Ana Vitória da Silva</span>
 </h1>
 
-<p align="justify">Front-end Developer from Fortaleza - CE, Brazil, graduating at Systems Development Analysis. My first "Hello World" was in pre-teens when I had contact with HTML, CSS and a little bit of JavaScript on Tumblr. 
+<p align="justify">Full Stack Developer from Fortaleza - CE, Brazil, graduated at Systems Development Analysis. My first "Hello World" was in pre-teens when I had contact with HTML, CSS and a little bit of JavaScript on Tumblr. 
 <br>
  Passionate about arts and technology, some of my hobbies are games, watching, reading, and playing clarinet sometimes, but I'm really into tenor saxophone.</a>.</p>
 
@@ -64,15 +64,6 @@ You can click the Preview link to take a look at your changes.
     <img src="https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white" />
   </div>
   
-</div>
-
-<div align="center">
-  <h2 align="left">My Projects and Contributions</h2>
-  <a href="https://github.com/gadu-vit/cimpo-nestjs-rest"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gadu-vit&repo=cimpo-nestjs-rest&bg_color=0d1117&hide_border=true&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF" /></a>
-  <a href="https://github.com/gadu-vit/cimpo-landing-page"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gadu-vit&repo=cimpo-landing-page&bg_color=0d1117&hide_border=true&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF" /></a>
-  <a href="https://github.com/gadu-vit/Certificard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gadu-vit&repo=Certificard&bg_color=0d1117&hide_border=true&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF" /></a>
-  <a href="https://github.com/gadu-vit/clone-tarefas-next-sp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gadu-vit&repo=clone-tarefas-next-sp&bg_color=0d1117&hide_border=true&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF" /></a>
-  <a href="https://github.com/gadu-vit/dio-lab-open-source"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gadu-vit&repo=dio-lab-open-source&bg_color=0d1117&hide_border=true&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF" /></a>
 </div>
 
 <details align="left">
