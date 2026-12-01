@@ -66,13 +66,6 @@ You can click the Preview link to take a look at your changes.
   
 </div>
 
-
-<div align="center">
-  <h2 align="left">GitHub Stats</h3>
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=gadu-vit&show_icons=true&count_private=true&hide_border=true&title_color=30A3DC&icon_color=30A3DC&text_color=30A3DC&bg_color=0d1117" /> 
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gadu-vit&layout=compact&hide_border=true&title_color=30A3DC&text_color=30A3DC&bg_color=0d1117" />
-</div>
-
 <div align="center">
   <h2 align="left">My Projects and Contributions</h2>
   <a href="https://github.com/gadu-vit/cimpo-nestjs-rest"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gadu-vit&repo=cimpo-nestjs-rest&bg_color=0d1117&hide_border=true&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF" /></a>
@@ -89,6 +82,6 @@ You can click the Preview link to take a look at your changes.
   - GitHub Stats by <a href="https://github.com/anuraghazra/github-readme-stats">anuraghazra</a>
   - Developer vector created by <a href="https://storyset.com/work">Work illustrations by Storyset</a>
  
-  <div align="right">Made with 💜 by <a href="https://github.com/gadu-vit">Ana Vitória da Silva</a>.</div>
+  <div align="right">Made with 💜 by <a href="https://github.com/gadu-vit">Ana Vitória Silva</a>.</div>
 
 </details>
